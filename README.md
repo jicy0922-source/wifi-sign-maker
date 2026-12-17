@@ -7,4 +7,4 @@ Make a printable Wi-Fi sign with a QR code: https://jicy0922-source.github.io/wi
 - US Letter and A4
 - WPA, WPA2 and open networks
 
-Fonts: Noto Sans KR and Noto Serif KR (SIL Open Font License 1.1).
+Fonts: Noto Sans KR and Bricolage Grotesque (SIL Open Font License 1.1).
